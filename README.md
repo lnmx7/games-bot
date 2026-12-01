@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/games-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/games_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Dark Studio` `Games` `Fun` `Trivia` `Entertainment`
 
 ## 🚀 Setup
