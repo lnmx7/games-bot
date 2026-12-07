@@ -2,7 +2,7 @@
 
 > A ready-made fun bot for your server: /trivia with button answers where the first correct answer wins, /rps rock-paper-scissors against the bot, /8ball, /coinflip, /dice with a side count you choose, and /choose to pick between options. Questions live in one array you can extend with your own.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/games-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/games_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/games-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/games_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -40,6 +40,6 @@ node index.js
 بوت ترفيه جاهز لسيرفرك: /trivia أسئلة ثقافية بأزرار وأول إجابة صحيحة تفوز، /rps حجر ورقة مقص ضد البوت، /8ball كرة سحرية، /coinflip عملة، /dice نرد بعدد أوجه تحدده، و/choose يختار لك بين خيارات. الأسئلة في مصفوفة وحدة تقدر تضيف عليها أسئلتك.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/games-bot/releases)
